@@ -1,0 +1,33 @@
+/* Brand basics */
+:root{
+  --brand:#0ea5e9; /* primary */
+  --brand-ink:#0b8cc4;
+}
+
+html,body{scroll-behavior:smooth}
+.navbar .btn{border-radius:1rem}
+.card-soft{background:#f8fafc;border:1px solid #eef2f7;border-radius:1rem;transition:transform .2s}
+.card-soft:hover{transform:translateY(-3px)}
+
+.hero{position:relative;background:linear-gradient(180deg,rgba(14,165,233,.08),transparent);}
+.hero-bg{position:absolute;inset:0;background:url('../img/placeholder.svg') center/cover;opacity:.06}
+.hero-card{border-radius:1rem}
+.badge.text-bg-primary{background:var(--brand)!important}
+.btn-primary{background:var(--brand);border-color:var(--brand)}
+.btn-primary:hover{background:var(--brand-ink);border-color:var(--brand-ink)}
+.btn-success{border-radius:1rem}
+
+.product-card{transition:transform .2s, box-shadow .2s}
+.product-card:hover{transform:translateY(-4px); box-shadow:0 .5rem 1rem rgba(0,0,0,.08)}
+
+.floating-wa{position:fixed; right:1rem; bottom:1rem; width:3.25rem; height:3.25rem; display:flex; align-items:center; justify-content:center}
+
+/* Splash */
+#splash{animation:fadeOut .6s ease forwards; animation-delay:1s; opacity:1}
+#splash.hide{opacity:0; visibility:hidden}
+.splash-spin{animation:spin 1.2s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+@keyframes fadeOut{to{opacity:0; visibility:hidden}}
+
+/* Utilities */
+.badge-cert{background:#e2f5ff; color:#0369a1}
